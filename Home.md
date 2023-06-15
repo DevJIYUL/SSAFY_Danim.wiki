@@ -1,6 +1,6 @@
 # API 명세서
 
 ### [User API](https://github.com/DevJIYUL/SSAFY_Danim/wiki/User-API)
-
+### [Post API](https://github.com/DevJIYUL/SSAFY_Danim/wiki/Post-API)
 
 
