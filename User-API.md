@@ -29,3 +29,26 @@ body: {
     ”userUid”: “5L”
 }
 ```
+
+### 소셜로그인 카카오
+```
+POST /api/login/kakao
+
+Host: localhost
+
+body: {
+    ‘accessToken’: ‘${accessToken}’,
+    ‘refreshToken’: ‘${refreshToken}’
+}
+```
+
+### 회원정보 수정 (프로필 이미지)
+```
+PUT /api/auth/user/info
+
+Host: localhost
+
+body: {
+    "profileImageUrl": "${S3-IMAGE}"
+}
+```
